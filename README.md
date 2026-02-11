@@ -1,2 +1,2 @@
-# Apex-XD
+# Apex-MD
 Whatsapp Bot
